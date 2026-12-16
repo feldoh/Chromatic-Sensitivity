@@ -1,5 +1,6 @@
 ﻿using Chromatic_Sensitivity.ColorControl;
 using HarmonyLib;
+using System.Reflection;
 using UnityEngine;
 using Verse;
 
@@ -30,7 +31,7 @@ public class ChromaticSensitivity : Mod
 #endif
 
         Harmony harmony = new("Taggerung.ChromaticSensitivity");
-        harmony.PatchAll();
+        harmony.PatchAll(Assembly.GetExecutingAssembly());
     }
 
     public override void DoSettingsWindowContents(Rect inRect)
