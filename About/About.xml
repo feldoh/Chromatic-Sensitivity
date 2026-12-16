@@ -8,6 +8,8 @@
         <li>1.4</li>
         <li>1.5</li>
         <li>1.6</li>
+    
+        <li>1.7</li>
     </supportedVersions>
     <packageId>Taggerung.ChromaticSensitivity</packageId>
     <description>Allows pawns to be affected by the colors they interact with. If you eat too many blueberries, you might just become one!</description>
@@ -31,3 +33,5 @@
         <li>erdelf.HumanoidAlienRaces</li>
     </loadAfter>
 </ModMetaData>
+
+
